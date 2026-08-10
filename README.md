@@ -80,4 +80,5 @@ pip install -r requirements.txt
 ---
 
 ## ✍️ Author
+
 Created by **Sujay Roy**
